@@ -12,3 +12,7 @@ The lecture notes and assignments make a good supplement to Learn You a Haskell,
 
   - [Spring 2013](http://www.seas.upenn.edu/~cis194/spring13/) by instructor Brent Yorgey.
   - [Spring 2015](http://www.seas.upenn.edu/~cis194/) by instructor Noam Zilberstein, covers some material different from 2013 in the later part of the course.
+
+#### [Exercism](http://exercism.io/languages/haskell)
+
+Try some hands-on Haskell coding exercises.
