@@ -1,1 +1,1 @@
-The BKK/hack resources wiki collects links to useful learning materials for topics of interest to community members. Please [contribute your favorites](https://github.com/bkkhack/resources#contributing)!
+The BKK/hack resources wiki collects links to useful learning materials for topics of interest to community members. See the list of pages in the sidebar for languages and subjects we've highlighted. Please [contribute your favorites](https://github.com/bkkhack/resources#contributing)!
