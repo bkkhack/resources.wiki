@@ -23,3 +23,7 @@ In a similar spirit, see the [Learn X in Y Minutes page for Go](https://learnxin
 #### [Resources for new Go programmers](http://dave.cheney.net/resources-for-new-go-programmers) by Dave Cheney
 
 A good list for books, articles, and tools by an active and respected member of the Go community.
+
+#### [Exercism](http://exercism.io/languages/go)
+
+Try some hands-on Go coding exercises.
