@@ -1,0 +1,1 @@
+The BKK/hack resources wiki collects links to useful learning materials for topics of interest to community members. Please [contribute your favorites](https://github.com/bkkhack/resources#contributing)!
