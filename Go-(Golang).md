@@ -1,4 +1,4 @@
-In my humble opinion, Go is not a great first language to learn if you're a beginner to programming, but I'll leave the choices to you.
+In [my](https://github.com/ches) humble opinion, Go is not a great first language to learn if you're a beginner to programming, but I'll leave the choices to you.
 
 #### [The Go Documentation Page](https://golang.org/doc/)
 
