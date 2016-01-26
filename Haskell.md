@@ -13,6 +13,50 @@ The lecture notes and assignments make a good supplement to Learn You a Haskell,
   - [Spring 2013](http://www.seas.upenn.edu/~cis194/spring13/) by instructor Brent Yorgey.
   - [Spring 2015](http://www.seas.upenn.edu/~cis194/) by instructor Noam Zilberstein, covers some material different from 2013 in the later part of the course.
 
+#### [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/)
+
+This has grown to cover a huge amount of ground, from language and concepts to tools. A good place to check for short, terse reference information.
+
 #### [Exercism](http://exercism.io/languages/haskell)
 
 Try some hands-on Haskell coding exercises.
+
+#### Set Up and Build Haskell Projects
+
+This is a brief getting started guide—you can find more detailed ones from other resources, but this should get you going within a few minutes at hack night.
+
+There are two popular choices for modern Haskell development environment setup: the [Haskell Platform] and [Stack]. With the Haskell Platform you'll use the [Cabal] tool to build projects and manage dependencies, comparable to `maven`, `pip`, `gem`, `npm`, `composer`, etc. if you're familiar with those tools for other languages. Stack is a wrapper of Cabal with similar commands, but it emphasizes using the [Stackage] repository for stable package releases, among some other extra features. You may have a smoother experience using Stack, but you will likely find more guides showing `cabal` usage since it is older and more of a community standard to-date. The choice is up to you.
+
+Install your choice of the tools according to the links above, or check your OS package manager—for OS X Homebrew for instance, you can `brew install haskell-stack`, or `brew tap caskroom/cask` followed by `brew cask install haskell-platform`.
+
+Once you've installed one of the toolsets, starting and building projects will look like this:
+
+##### With Cabal (Haskell Platform)
+
+    $ mkdir helloworld && cd helloworld
+    $ cabal update  # First time: refresh cabal's index of the latest library packages
+    $ cabal init    # Interactively prompts you to set up a new project.
+                    # Choose an executable project, rather than library.
+    $ echo 'main = putStrLn "Hello, world!"' > Main.hs
+    $ cabal run
+
+Cabal now supports "sandboxes" which isolate dependencies for each project that you work on, like virtualenv for Python, `node_modules` in the project for `npm`, etc. This is strongly recommended. Just run `cabal sandbox init` and Cabal will then use the project-specific sandbox. `cabal freeze` creates a `cabal.config` config file with explicit dependency versions which you can check into version control for a team.
+
+For more, read [the Cabal guides][Cabal] or [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/#cabal).
+
+##### With Stack
+
+    $ stack new helloworld
+    $ cd helloworld
+    $ stack setup  # Installs Haskell compiler (GHC) if needed.
+    $ stack build
+    $ stack exec helloworld-exe
+
+Stack uses sandbox-like project isolation functionality like by default, so you don't encounter dependency version conflicts across multiple Haskell projects.
+
+For more, read [the full Stack user guide](http://docs.haskellstack.org/en/stable/GUIDE.html).
+
+[Haskell Platform]: https://www.haskell.org/platform/
+[Stack]: http://haskellstack.org/
+[Cabal]: https://www.haskell.org/cabal/
+[Stackage]: https://www.stackage.org/
