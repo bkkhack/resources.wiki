@@ -26,4 +26,6 @@ A good list for books, articles, and tools by an active and respected member of 
 
 #### [Exercism](http://exercism.io/languages/go)
 
-Try some hands-on Go coding exercises.
+Try some hands-on Go coding exercises. Exercism presents problems to solve with failing tests, urging you to write code to get the tests passing. This is similar to the style of [koans], but with an added (optional) element of online peer review.
+
+[koans]: http://www.lauradhamilton.com/learn-a-new-programming-language-today-with-koans
