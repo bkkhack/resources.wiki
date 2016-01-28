@@ -19,7 +19,9 @@ This has grown to cover a huge amount of ground, from language and concepts to t
 
 #### [Exercism](http://exercism.io/languages/haskell)
 
-If you've learned the basic language syntax, try some hands-on Haskell coding exercises.
+If you've learned the basic language syntax, try some hands-on Haskell coding exercises. Exercism presents problems to solve with failing tests, urging to write code to get the tests passing. This is similar to the style of [koans], but with an added (optional) element of online peer review.
+
+[koans]: http://www.lauradhamilton.com/learn-a-new-programming-language-today-with-koans
 
 #### Set Up and Build Haskell Projects
 
