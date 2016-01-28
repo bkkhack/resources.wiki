@@ -52,7 +52,7 @@ For more, read [the Cabal guides][Cabal] or [What I Wish I Knew When Learning Ha
     $ stack build
     $ stack exec helloworld-exe
 
-Stack uses sandbox-like project isolation functionality like by default, so you don't encounter dependency version conflicts across multiple Haskell projects.
+Stack uses sandbox-like project isolation functionality by default, so you don't encounter version conflicts for dependencies used across multiple Haskell projects.
 
 For more, read [the full Stack user guide](http://docs.haskellstack.org/en/stable/GUIDE.html).
 
