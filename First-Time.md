@@ -9,7 +9,7 @@ looking for. This section seeks to give pointers to beginners who may need some
 background knowledge before deciding where to go further.
 
 Some language-specific introductory materials are suitable for beginners, like
-[Learn Python the Hard Way], but many will assume prior programming experience.
+[Learn Python the Hard Way] (or [other python courses](https://github.com/bkkhack/resources/wiki/Python#first-time-programmers)), but many will assume prior programming experience.
 If you're a "top-down", hands-on learner, try resources in the style of the
 "Hard Way" series, or interactive online systems like [Treehouse]. If you're
 more of a bottom-up learner that likes to understand theory, the online
