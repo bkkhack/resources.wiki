@@ -1,9 +1,8 @@
 ## Python
 
-A good choice for starting programming or for doing web, devops, analytics. Good all round language know for it's readability and consistent style.
+A good choice for starting programming or for doing web, devops, analytics. Good all round language know for its readability and consistent style.
 
-## First time programmers
-
+## First-time programmers
 
  + [Programming for Everybody (Getting Started with Python) 2-4h/w](https://www.coursera.org/learn/python) - aims to teach everyone the basics of programming computers
  
