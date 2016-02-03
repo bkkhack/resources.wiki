@@ -1,4 +1,3 @@
-
 General Knowledge
 -----------------
 
@@ -25,15 +24,8 @@ formal knowledge, but watching lectures might not be the most fun thing to do at
 hack nights, unless you recruit some peers to join you :-)
 
 
-
-
-[wiki]: https://github.com/bkkhack/resources/wiki
-[hack night meetups]: http://www.meetup.com/bkkhack/
 [Learn Python the Hard Way]: http://learnpythonthehardway.org/
 [Treehouse]: https://teamtreehouse.com/
-[@ches]: https://github.com/ches
-[@djay]: https://github.com/djay
-[open an issue]: https://github.com/bkkhack/resources/issues/new
 [other python courses]: https://github.com/bkkhack/resources/wiki/Python#first-time-programmers
 
 <!-- vim:set expandtab textwidth=79: -->
