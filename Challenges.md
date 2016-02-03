@@ -10,6 +10,8 @@ try these:
   - [HackerRank](https://www.hackerrank.com/)
   - [CodeChef](https://www.codechef.com/problems/school)
   - [FreeCodeCamp](http://www.freecodecamp.com/)
+  - [Kaggle](https://www.kaggle.com/) for challenges and competitions if you're
+    interested in data science.
 
 This kind of practice can be a more fun fit for the environment of a hack night,
 so you may want to try studying background material in advance.
