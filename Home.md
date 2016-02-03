@@ -1,4 +1,7 @@
-The BKK/hack resources wiki collects links to useful learning materials for topics of interest to community members. See the list of pages in the sidebar for languages and subjects we've highlighted. Please [contribute your favorites](https://github.com/bkkhack/resources#contributing)!
+The BKK/hack resources wiki collects links to useful learning materials for
+topics of interest to community members. See the list of pages in the sidebar
+for languages and subjects we've highlighted. Please [contribute your
+favorites](https://github.com/bkkhack/resources#contributing)!
 
 BKK/hack Resources
 ==================
@@ -29,8 +32,6 @@ Thai translations of text are always a valued contribution!
 
 [wiki]: https://github.com/bkkhack/resources/wiki
 [hack night meetups]: http://www.meetup.com/bkkhack/
-[Learn Python the Hard Way]: http://learnpythonthehardway.org/
-[Treehouse]: https://teamtreehouse.com/
 [@ches]: https://github.com/ches
 [@djay]: https://github.com/djay
 [open an issue]: https://github.com/bkkhack/resources/issues/new
