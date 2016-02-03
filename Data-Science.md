@@ -36,7 +36,8 @@ Titanic problem:
 
 Ezzeri Esa has also made [a free tutorial][esa] for the Titantic problem available
 which he has presented to groups like the Pycon UK conference, also using
-Python with the pandas and scikit-learn libraries.
+Python with the pandas and scikit-learn libraries. These lessons are presented
+with the popular iPython Notebook interactive worksheet format.
 
 [Kaggle]: https://www.kaggle.com/
 [esa]: https://github.com/savarin/pyconuk-introtutorial
