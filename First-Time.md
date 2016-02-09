@@ -26,6 +26,8 @@ science material available:
   - [Computer Science on Coursera](https://www.coursera.org/browse/computer-science?languages=en)
   - [Computer Science on edX](https://www.edx.org/course/subject/computer-science)
   - [Computing on Khan Academy](https://www.khanacademy.org/computing)
+  - [Open Source Society University](https://github.com/open-source-society/computer-science) –
+    A collected curriculum from curated MOOC sources.
 
 If you discover that you enjoy programming, you'll almost certainly want to
 explore some of the theory and formal knowledge eventually, but watching
