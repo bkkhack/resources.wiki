@@ -45,7 +45,7 @@ Once you've installed one of the toolsets, starting and building projects will l
 
 Stack uses sandbox-like project isolation functionality by default, so you don't encounter version conflicts for dependencies used across multiple Haskell projects.
 
-For more, read [the full Stack user guide](http://docs.haskellstack.org/en/stable/GUIDE.html).
+For more, read [the full Stack user guide](http://docs.haskellstack.org/en/stable/GUIDE.html), or try [a comprehensive video tutorial](https://www.youtube.com/watch?v=sRonIB8ZStw) if you like learning by video.
 
 ##### With Cabal (Haskell Platform)
 
