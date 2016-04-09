@@ -24,7 +24,7 @@ A more advanced course following from the preceding one, with a focus on concurr
 
 ## Scala.js
 
-[Scala.js](http://www.scala-js.org/) provides the ability to compile Scala to JavaScript to run in the browser or other JS runtimes (Node.js, [Electron](http://electron.atom.io/), etc.). This is an exciting way to learn about Scala in the context of more interactive applications (client- and server-side!), while still writing statically-typed code with powerful IDE support. A few resources:
+[Scala.js](http://www.scala-js.org/) provides the ability to compile Scala to JavaScript to run in the browser or other JS runtimes (Node.js, [Electron](http://electron.atom.io/), [serverless with AWS Lambda][scalajs-lambda], etc.). This is an exciting way to learn about Scala in the context of more interactive applications (client- and server-side!), while still writing statically-typed code with powerful IDE support. A few resources:
 
 - The [official introductory tutorial](http://www.scala-js.org/tutorial/basic/)
 - [Hands-on Scala.js](http://www.lihaoyi.com/hands-on-scala-js/), a fantastic guide by [Li Haoyi](https://github.com/lihaoyi) who has been a great ambassador and contributor to Scala.js.
@@ -32,3 +32,5 @@ A more advanced course following from the preceding one, with a focus on concurr
 ## Set Up and Build Scala Projects
 
 TODO: a quick-start guide to a basic SBT project config
+
+[scalajs-lambda]: http://underscore.io/blog/posts/2016/03/21/serverless-scale-summit.html
