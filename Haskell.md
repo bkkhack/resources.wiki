@@ -2,6 +2,10 @@
 
 A popular whimsical book available on the web for free, often suggested as the first place to start for learning Haskell.
 
+#### [Write Yourself a Scheme](https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours)
+
+Many Haskell tutorials are more like guided tours of the language's features Write Yourself a Scheme is all about practice. If you need to get your hands dirty with Haskell this will help out.
+
 #### [Real World Haskell](http://book.realworldhaskell.org/) from O'Reilly
 
 Although it is becoming dated, this is still a frequently-referenced resource thoroughly covering Haskell fundamentals.
