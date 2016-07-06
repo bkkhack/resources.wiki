@@ -6,4 +6,4 @@ What is Clojure?
 - [Try Clojure](http://www.tryclj.com/) - no installation required! Try typing `(+ 2 2)`. Hopefully you get `4`.
 - [Clojure for the Brave and True](http://www.braveclojure.com/getting-started/) - A great tutorial that covers installation, basic programming and advanced patterns.
 - [ClojureScript Koans](http://clojurescriptkoans.com/) - Learn ClojureScript (which is like Clojure, but compiles to javascript) by filling in the blanks.
-
+- [4Clojure](http://www.4clojure.com) - Is a series of fill in the blanks programming problems with ascending difficultly and leaderboards
