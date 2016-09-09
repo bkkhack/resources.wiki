@@ -27,7 +27,7 @@ Done. You may need [Xcode] at this stage, and you will certainly need it if you 
 
 ##### Linux #####
 
-TODO
+You'll most likely prefer to install Node through your distribution's package manager. Check [the official docs for Linux packages](https://nodejs.org/en/download/package-manager/) to find instructions and recommended package repositories for your distro.
 
 ##### Windows #####
 
