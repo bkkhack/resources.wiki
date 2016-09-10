@@ -25,13 +25,17 @@ As a developer working on a Mac, you're probably familiar with [Homebrew](http:/
 
 Done. You may need [Xcode] at this stage, and you will certainly need it if you want to build your app for iOS and develop with native Apple device features (more about this below).
 
+You can also get a Mac `.pkg` installer from [the Node.js downloads page][node downloads] if you don't use Homebrew or prefer the installer for some reason.
+
 ##### Linux #####
 
 You'll most likely prefer to install Node through your distribution's package manager. Check [the official docs for Linux packages](https://nodejs.org/en/download/package-manager/) to find instructions and recommended package repositories for your distro.
 
 ##### Windows #####
 
-TODO
+Get the Node.js installer package from [the Node.js downloads page][node downloads] and run the installer. Accept the defaults in the installer to install `npm` and modify your `PATH`. The `node` and `npm` commands should then be available at the Windows command prompt.
+
+[node downloads]: https://nodejs.org/en/download/
 
 ### What You'll Need – Native Features and Testing on Devices or Simulators ###
 
