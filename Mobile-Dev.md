@@ -29,7 +29,7 @@ You can also get a Mac `.pkg` installer from [the Node.js downloads page][node d
 
 ##### Linux #####
 
-You'll most likely prefer to install Node through your distribution's package manager. Check [the official docs for Linux packages](https://nodejs.org/en/download/package-manager/) to find instructions and recommended package repositories for your distro.
+You'll most likely prefer to install Node through your distribution's package manager (e.g. `apt`). Check [the official docs for Linux packages](https://nodejs.org/en/download/package-manager/) to find instructions and recommended package repositories for your distro.
 
 ##### Windows #####
 
@@ -47,29 +47,63 @@ One component is needed for any of the device platforms, Cordova:
 
 #### Building for iOS ####
 
-You'll need a Mac and [Xcode]. Then:
+You'll need a Mac and [Xcode]. As if that enormous Xcode download wasn't enough, there is one more: the iOS simulator. Run Xcode.app, open `Preferences…` from the Xcode menu in the menubar, click the Downloads tab, and install a simulator from this view. You can now quit Xcode.
+
+Then in your project:
 
     $ ionic platform add ios
     $ ionic emulate ios
 
-This should run your app in the iOS emulator.
+This should run your app in the iOS simulator. It may unhelpfully launch in the background behind other apps. To customize what type of device is simulated, [try this](https://github.com/driftyco/ionic-cli/issues/317#issuecomment-120518354).
 
 #### Building for Android ####
 
-You will need [the Android SDK](https://developer.android.com/studio/index.html). Note that you do **not** need the complete Android *Studio* if you don't want it (the IntelliJ-based IDE), you can scroll to the bottom of the download page to find the section "Get just the command line tools" and install only the SDK.
+*Warning: things get a bit messy from here. The Android toolchain is kind of a shitshow.*
 
-If you're on a Mac using Homebrew, it's especially convenient to use:
+You will need [the Android SDK](https://developer.android.com/studio/index.html). Note that you do **not** need the complete Android *Studio* if you don't want it (the IntelliJ-based IDE, targeting Java development), you can scroll to the bottom of the download page to find the section "Get just the command line tools" and install only the SDK.
+
+For Windows, get and run the installer. If you're on a Mac using Homebrew, it's convenient to use:
 
     $ brew install android-sdk
 
-Now for Ionic:
+Then you'll need to run the Android SDK Manager GUI and install a few of its packages. You should be able to start this by running the command `android` after the installation above. From there, select and install the following:
+
+- Tools > Android SDK Platform-tools
+- Tools > Android SDK Build-tools
+
+##### Choice of Emulator #####
+
+You have a couple of choices for an emulator: the standard Android SDK emulators, or Ionic supports the third-party [Genymotion] emulator because the standard one is often very slow. Genymotion is a commercial tool; there is a free developer version available that you can try, it has many limitations but is easier to use and faster. The choice is up to you.
+
+###### Standard Android Emulator ######
+
+Standard Android emulators are installed through the same SDK Manager GUI as above. Run `android` and select and install these:
+
+- Android 6.0 (API 23) > SDK Platfrom (Ionic/Cordova currently needs this version for emulating)
+- Android 6.0 (API 23) > Intel x86 Atom System Image (or Atom_64)
+
+You can use any system image if you're targeting an exotic type of device, but emulation performance will be best with an Intel image. You can optionally take these steps to further improve performance:
+
+- Extras > Intel x86 Emulator Accelerator (HAXM installer) in the SDK Manager
+- That doesn't actually *install* the accelerator, it installs its installer… (I told you this was a shitshow). See [Intel's official HAXM docs](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager) for your platform, they show what to run after using Android SDK Manager in order to complete the installation.
+
+Finally for Ionic:
+
+    $ ionic platform add android
+    $ ionic emulate android
+
+If you missed any of the package installations, the `ionic emulate` command should output an error telling you exactly what's missing. See [the official user guide](https://developer.android.com/studio/run/emulator.html) for the Android Emulator for more details on using it.
+
+###### Genymotion ######
+
+Download the free personal edition of Genymotion [from the website][Genymotion]. Once installed, run the Genymotion app, open Settings and select the ADB tab. Set it **not** to use Genymotion Android tools—point it to your Android SDK installation [as described here](http://stackoverflow.com/questions/35959350/react-native-android-genymotion-adb-server-didnt-ack). On my OS X system with version current as of writing, the SDK path to enter here is `/usr/local/Cellar/android-sdk/24.4.1_1`—adjust for your platform.
+
+Now, close the settings, click `Add` to create a new virtual device (using one with Android API 23), then start it. When you use Genymotion, it will be treated as an actual connected device so you'll use the `ionic run` command instead of `emulate`:
 
     $ ionic platform add android
     $ ionic run android
 
-This should run your app in the emulator. You may need to install a system image first, which you can do from the GUI launched by the `android` CLI command after installing the SDK.
-
-Ionic recommends the [Genymotion](https://www.genymotion.com/) emulator, a third-party commercial tool that is much faster than the standard Android SDK emulator. There is a free developer version available that you can try, though it has many limitations. The choice is up to you, and Ionic should launch whichever one you have installed.
+This should launch your app in the running Genymotion device.
 
 #### Building for Universal Windows Platform ####
 
@@ -83,3 +117,4 @@ That's it for development environment setup, carry on with [the tutorial](http:/
 [Xcode]: https://developer.apple.com/xcode/
 [1]: http://ionicframework.com/docs/v2/getting-started/installation/
 [2]: https://nodejs.org/dist/latest-v5.x/
+[Genymotion]: https://www.genymotion.com/
