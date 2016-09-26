@@ -24,8 +24,9 @@ Contributing
 
 We welcome community members to contribute your ideas for this guide! Please ask
 [@ches] or [@djay] for permissions to edit the wiki, or [open an issue] if you
-have a question or a suggestion that merits discussion. Our Slack channel
-`#bkkhack` on <http://thailanddevs.com/> is also a good place for discussions.
+have a question or a suggestion that merits discussion.
+[Our Gitter channel](https://gitter.im/bkkhack/hacknights) is also a good place
+for discussions.
 
 Thai translations of text are always a valued contribution!
 
