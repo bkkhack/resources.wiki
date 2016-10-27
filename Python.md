@@ -8,6 +8,8 @@ A good choice for starting programming or for doing web, devops, analytics. Good
  
  + [Learn Python the Hard way](http://learnpythonthehardway.org/)
 
+ + [Programming Foundations with Python - Udacity](https://www.udacity.com/course/programming-foundations-with-python--ud036)
+
 ## Some previous experience
 
 + [Google Python Course](https://developers.google.com/edu/python/?hl=en) - for people with a little bit of programming experience who want to learn Python
