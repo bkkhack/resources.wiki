@@ -17,7 +17,7 @@ The lecture notes and assignments make a good supplement to Learn You a Haskell,
   - [Spring 2013](http://www.seas.upenn.edu/~cis194/spring13/) by instructor Brent Yorgey.
   - [Spring 2015](http://www.seas.upenn.edu/~cis194/) by instructor Noam Zilberstein, covers some material different from 2013 in the later part of the course.
 
-#### [edX - Introduction to Functional Programming] (https://www.edx.org/course/introduction-functional-programming-delftx-fp101x-0)
+#### [edX - Introduction to Functional Programming](https://www.edx.org/course/introduction-functional-programming-delftx-fp101x-0)
 
 This course is designed to give a comprehensive introduction to functional programming using Haskell as the primary language. The lectures are fun and of just the right length with good exercise questions. The programming assignments are quite easy but are good enough to get the theoretical concepts through to the student. Overall, a good course for someone who has some experience in programming but knows nothing about functional programming or Haskell.
 
