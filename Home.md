@@ -17,7 +17,7 @@ the time, so please contribute your favorites.
 
 If you've got a particular language or technology in mind that you're ready to
 learn, find it on the right menu and see if we have pointers. If you're brand
-new to programming, try [[First Time]].
+new to programming, try [[Learn Programming]].
 
 Contributing
 ------------
